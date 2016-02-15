@@ -6,3 +6,4 @@
 6. [Metodologias](https://github.com/NunoFilipeSantos/dinamizacaoensinoprogramacao/wiki/Metodologias)  
 7. [Avaliação](https://github.com/NunoFilipeSantos/dinamizacaoensinoprogramacao/wiki/Avaliação)  
 8. [Bibliografia](https://github.com/NunoFilipeSantos/dinamizacaoensinoprogramacao/wiki/Bibliografia)  
+9. [Recursos](https://github.com/NunoFilipeSantos/dinamizacaoensinoprogramacao/wiki/Recursos)  
