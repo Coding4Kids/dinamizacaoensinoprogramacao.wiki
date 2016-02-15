@@ -1,1 +1,1 @@
-Coming soon
+![Sense HAT](https://www.raspberrypi.org/wp-content/uploads/2015/06/astro-pi-hat.png)
