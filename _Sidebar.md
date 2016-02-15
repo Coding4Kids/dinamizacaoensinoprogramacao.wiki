@@ -3,6 +3,6 @@
 3. [Projetos](https://github.com/NunoFilipeSantos/dinamizacaoensinoprogramacao/wiki/Projetos)  
 4. [Efeitos a Produzir](https://github.com/NunoFilipeSantos/dinamizacaoensinoprogramacao/wiki/Efeitos-a-Produzir)  
 5. [Plano](https://github.com/NunoFilipeSantos/dinamizacaoensinoprogramacao/wiki/Plano)  
-6. [Metodologia](https://github.com/NunoFilipeSantos/dinamizacaoensinoprogramacao/wiki/Metodologia)  
+6. [Metodologias](https://github.com/NunoFilipeSantos/dinamizacaoensinoprogramacao/wiki/Metodologias)  
 7. [Avaliação](https://github.com/NunoFilipeSantos/dinamizacaoensinoprogramacao/wiki/Avaliação)  
 8. [Bibliografia](https://github.com/NunoFilipeSantos/dinamizacaoensinoprogramacao/wiki/Bibliografia)  
