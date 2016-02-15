@@ -1,4 +1,4 @@
-[Início](NunoFilipeSantos/dinamizacaoensinoprogramacao/wiki/Home)  
+[Início](NunoFilipeSantos/dinamizacaoensinoprogramacao/wiki)  
 [Conteúdos](NunoFilipeSantos/dinamizacaoensinoprogramacao/wiki/Conteúdos)  
 [Efeitos a Produzir](NunoFilipeSantos/dinamizacaoensinoprogramacao/wiki/Efeitos-a-Produzir)  
 [Plano](NunoFilipeSantos/dinamizacaoensinoprogramacao/wiki/Plano)  
