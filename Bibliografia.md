@@ -19,3 +19,5 @@
 10. Walter F. Tichy, Nico Habermann e Lutz Prechelt. Summary of the Dagstuhl workshop on future directions in software engineering, 1993. doi:10.1145/157397.157399.  
 
 11. Raspberry Pi Foundation. Raspberry Pi Resources, 2016 https://www.raspberrypi.org/resources/  
+  
+12. Classroom for GitHub, GitHub, 2016 https://education.github.com/guide  
