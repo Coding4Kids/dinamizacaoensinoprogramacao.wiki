@@ -16,7 +16,7 @@ De modo a agilizar a criação do projeto, será facultado um repositório de ex
 1. Criem um [**clone**][ref-clone] do repositório no vosso computador.
 1. Alterem os ficheiros e façam [**commit**][ref-commit] para guardar as vossas soluções localmente.
 1. Façam [**push**][ref-push] para sincronizar as alterações no GitHub.
-1. Criem um[**pull request**][pull-request] no repositório original para entregar o trabalho.
+1. Criem um [**pull request**][pull-request] no repositório original para entregar o trabalho.
 
 <!-- Links -->
 [repositorio]: https://github.com/Coding4Kids/dinamizacaoensinoprogramacao
