@@ -15,5 +15,5 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 ***
 ### 2.4. Primeiro checkpoint do Projeto Global  
 Revisão dos temas e do estado dos projetos. 
-Serão apontadas correções e sugestões com base no sistema de Issues no Github no repositório de cada equipa.
+Serão apontadas correções e sugestões com base no sistema de [Issues](https://guides.github.com/features/issues/) no Github no repositório de cada equipa.
   
