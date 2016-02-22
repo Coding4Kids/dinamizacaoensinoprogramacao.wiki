@@ -1,4 +1,4 @@
-### Regras e Instruções  
+### Regras
   
 De modo a praticar a colaboração em projetos de código, poderão trabalhar com colegas do Porto ou Almada.  
   
@@ -9,3 +9,25 @@ Todos os projetos deverão ter no ficheiro README.MD:
 * Atribuição a autores externos caso tenham sido usados como inspiração para os projetos
 
 De modo a agilizar a criação do projeto, será facultado um repositório de exemplo para ser clonado pelos formandos.
+
+### Instruções
+
+1. Inicialmente façam um [**fork**][forking] do [repositório][repositorio].
+1. Criem um [**clone**][ref-clone] do repositório no vosso computador.
+1. Alterem os ficheiros e façam [**commit**][ref-commit] para guardar as vossas soluções localmente.
+1. Façam [**push**][ref-push] para sincronizar as alterações no GitHub.
+1. Criem um[**pull request**][pull-request] no repositório original para entregar o trabalho.
+
+<!-- Links -->
+[repositorio]: https://github.com/Coding4Kids/dinamizacaoensinoprogramacao
+[create-repo]: https://help.github.com/articles/create-a-repo
+[private-repos]: /guide/private_repos
+[add-to-team-action]: https://github.com/education/teachers_pet/#giving-others-access
+[teachers-pet]: https://github.com/education/teachers_pet
+[help-add-to-team]: https://help.github.com/articles/adding-organization-members-to-a-team
+[help-access-control]: https://help.github.com/articles/what-are-the-different-access-permissions#organization-accounts
+[forking]: https://guides.github.com/activities/forking/
+[ref-clone]: http://gitref.org/creating/#clone
+[ref-commit]: http://gitref.org/basic/#commit
+[ref-push]: http://gitref.org/remotes/#push
+[pull-request]: https://help.github.com/articles/creating-a-pull-request
