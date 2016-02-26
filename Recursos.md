@@ -7,7 +7,8 @@
 |Self-driving Toy Car  |Raspberry Pi, Arduino  |[Ver mais](http://fossbytes.com/programmer-makes-self-driving-toy-car-powered-by-raspberry-pi-arduino-python/)  |
 |Raspberry Pi IV Beginners  |Raspberry Pi  |[Ver mais](https://www.youtube.com/user/RaspberryPiBeginners/playlists)  |
 |Seven Ready Made Raspberry Pi Projects  |Raspberry Pi  |[Ver mais](http://lifehacker.com/seven-ready-made-raspberry-pi-projects-you-can-install-1691368805)  |
-|Speech Synthesis on Raspberry Pi  |Raspberry Pi  |[Ver mais](https://learn.adafruit.com/speech-synthesis-on-the-raspberry-pi)  |
+|Speech Synthesis on Raspberry Pi  |Raspberry Pi  |[Ver mais](https://learn.adafruit.com/speech-synthesis-on-the-raspberry-pi)  |  
+|Coding Resources |Vários |[Ver mais](http://resources.thecodingcorner.com/search/label/5%20Stars) |  
   
 ### Hardware  
 
