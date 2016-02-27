@@ -1,3 +1,8 @@
+### Objetivos  
+
+O projeto global terá como principal objetivo a criação de uma atividade de apoio ao Ensino de Programação para jovens.  
+Como tal, deverão ter em mente o vosso público alvo (idade, conhecimentos, atenção, nível de leitura e compreensão...), o que pretendem que seja passado aos vossos alunos e um modo de os avaliar.
+
 ### Regras
   
 De modo a praticar a colaboração em projetos de código, poderão trabalhar com colegas do Porto ou Almada.  
