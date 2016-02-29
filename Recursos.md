@@ -13,7 +13,8 @@
 ### Hardware  
 
 |Nome  |Preço Médio  |Link  |
-|---|---|---|
+|---|---|---|  
+|Raspberry Pi 3 |35€ |[Ver mais](https://www.raspberrypi.org/blog/raspberry-pi-3-on-sale/) |  
 |Raspberry Pi 2  |35€  |[Ver mais](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/)  |
 |Sense HAT  |25€  |[Ver mais](https://www.raspberrypi.org/products/sense-hat/)  |
 |Arduino  |35€  |[Ver mais](https://store.arduino.cc/product/GBX00066)  |
