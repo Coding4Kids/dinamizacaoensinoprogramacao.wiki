@@ -2,8 +2,8 @@
   
 ##### Duração: 2h  
   
-> "(...) the proper way to teach, at least for beginners, is practice against an “ideal model” with corrections.
-It is the last part where “minimally guided instruction” fails. If you want “they should do it the same way that experts do it,” experts must be on hand to correct errors and show improvements. If this is not the case, bad habits will creep in and stay. - Michael Lewchuk *in [What’s the Best Way to Teach Computer Science to Beginners?](http://cacm.acm.org/magazines/2015/2/182637-whats-the-best-way-to-teach-computer-science-to-beginners/abstract)*  
+> "(...) the proper way to teach, at least for beginners, is practice against an "ideal model" with corrections.
+It is the last part where "minimally guided instruction" fails. If you want “they should do it the same way that experts do it", experts must be on hand to correct errors and show improvements. If this is not the case, bad habits will creep in and stay." - Michael Lewchuk *in [What’s the Best Way to Teach Computer Science to Beginners?](http://cacm.acm.org/magazines/2015/2/182637-whats-the-best-way-to-teach-computer-science-to-beginners/abstract)*  
   
 [Slides](https://drive.google.com/open?id=16XK0OOY4-RzHT8-5fnFAUXmtgakY441wXxtHq9AjX3g)  
   
