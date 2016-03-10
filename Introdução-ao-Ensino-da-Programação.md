@@ -23,8 +23,7 @@
   
 ##### Duração: 2h  
   
->We teach programming by having students program.  
-> -Mark Guzdial *in* [What’s the Best Way to Teach Computer Science to Beginners?](http://cacm.acm.org/magazines/2015/2/182637-whats-the-best-way-to-teach-computer-science-to-beginners/abstract)  
+> "We teach programming by having students program." - Mark Guzdial *in [What’s the Best Way to Teach Computer Science to Beginners?](http://cacm.acm.org/magazines/2015/2/182637-whats-the-best-way-to-teach-computer-science-to-beginners/abstract)*  
   
 [Regras](https://github.com/Coding4Kids/dinamizacaoensinoprogramacao/wiki/Regras)  
   
