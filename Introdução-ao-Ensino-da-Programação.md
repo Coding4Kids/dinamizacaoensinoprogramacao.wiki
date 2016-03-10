@@ -12,6 +12,8 @@ It is the last part where "minimally guided instruction" fails. If you want “t
   
 ##### Duração: 2h  
   
+> "To me, the basic idea of computing is you have to get a computer to solve a problem: you have to come up with an algorithm, a set of instructions. If you can do that, it’s a hugely valuable skill whenever you’re working as a team for any kind of project," - Bill Mitchell *in [The Guardian: Kids coding at school: 'When you learn computing, you're thinking about thinking'](http://www.theguardian.com/technology/2014/sep/22/computing-bcs-uk-computing-curriculum)*  
+  
 [Slides](https://drive.google.com/open?id=16HgeH6utIHhYy4Zg-CTYp764J_2PKgA_o8z0v1NJmfs)  
   
 ***
