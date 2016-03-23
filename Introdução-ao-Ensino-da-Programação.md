@@ -24,6 +24,11 @@ It is the last part where "minimally guided instruction" fails. If you want “t
 [Slides](https://drive.google.com/open?id=1ahnrzegNzFhjzkJub2lkJXXbqncsSDKzxr6pGsgZ4XA)
   
 ***
+#### Atividades:  
+  
+[Code Academy Python](https://www.codecademy.com/learn/python)  
+[Learn Python](http://www.learnpython.org)  
+  
 ### 1.4. Arranque do Projeto Global  
   
 ##### Duração: 2h  
